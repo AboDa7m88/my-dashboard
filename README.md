@@ -49,22 +49,32 @@ Here is the visual layout of the files and folders:
  ┣ 📜 schedule.html        # Component: Weekly timetable
  ┗ 📜 stats.html           # Component: Quick statistics widgets
 
-## 🚀 How to Run Locally
+## 🚀 How to Run Locally (Important!)
 
-Because this project uses the JavaScript `fetch` API to load local HTML files, **it cannot be run by simply double-clicking the `index.html` file** (this will cause a CORS error in the browser). You must serve it through a local web server.
+⚠️ **Note:** You cannot just double-click the `index.html` file to open it in your browser. Because this project uses the JavaScript `fetch()` API to dynamically load the HTML components, opening it directly from your file system will cause a browser security error (CORS policy) and the page will appear blank.
 
-**Option 1: Using VS Code (Recommended)**
-1. Open the project folder in Visual Studio Code.
-2. Install the **Live Server** extension.
-3. Right-click on `index.html` and select **"Open with Live Server"**.
+To view the project, you must run it through a local web server. Choose one of the easy options below:
 
-**Option 2: Using Python**
-If you have Python installed, open your terminal in the project folder and run:
-\`\`\`bash
-python -m http.server
-\`\`\`
-Then open your browser and go to `http://localhost:8000`.
+### Option 1: Using VS Code (Easiest & Recommended)
+1. Open the main project folder in **Visual Studio Code**.
+2. Go to the Extensions tab on the left sidebar (or press `Ctrl + Shift + X`).
+3. Search for the **Live Server** extension (by Ritwick Dey) and click Install.
+4. Open your `index.html` file in the editor.
+5. Right-click anywhere inside the code and select **"Open with Live Server"** (Alternatively, you can click the **"Go Live"** button located at the bottom-right corner of the VS Code window).
+6. Your browser will automatically open the live project at `http://127.0.0.1:5500`.
 
+### Option 2: Using Python (If you have Python installed)
+1. Open your terminal or command prompt.
+2. Navigate to your main project folder.
+3. Run the following command:
+   ```bash
+   python -m http.server
+
+
+## 🌐 Live Demo
+
+You can view the live version of this project here: 
+[https://singular-praline-bfa870.netlify.app/]
 
 ## 👨‍💻 Author
 
