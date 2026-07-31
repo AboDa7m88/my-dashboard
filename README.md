@@ -24,23 +24,30 @@ A fully responsive, modern student dashboard created as a final project for the 
 
 ## 📂 Project Structure
 
-\`\`\`text
-📁 project-folder/
-├── 📁 assets/
-│   └── 📁 imgs/             # Project images and profile pictures
-├── index.html               # Main entry point and layout container
-├── navbar.html              # Navigation bar component
-├── hero.html                # Welcome banner component
-├── profile.html             # Student profile card component
-├── stats.html               # KPI and statistics widgets
-├── courses.html             # Enrolled courses cards
-├── schedule.html            # Weekly timetable
-├── assignments.html         # Pending and completed tasks
-├── grades.html              # Academic performance table
-├── announcement.html        # Latest news cards
-├── contact.html             # Communication form
-└── footer.html              # Page footer component
-\`\`\`
+The project follows a simple component-based approach to keep the code clean and maintainable. 
+
+* **`index.html`**: This is the main skeleton of the dashboard. It contains the empty layout containers (like `<div id="navbar"></div>`).
+* **Component Files**: Each section of the page (like the navbar, profile, or courses) has its own separate `.html` file.
+* **JavaScript Engine**: Inside `index.html`, a custom script uses the `fetch()` API to load all the individual component files and inject them into the main page dynamically.
+
+Here is the visual layout of the files and folders:
+
+```text
+📦 Student-Portal-Project
+ ┣ 📂 assets
+ ┃ ┗ 📂 imgs               # Contains all project images (logo, profile pic, course banners)
+ ┣ 📜 index.html           # Main entry point, layout skeleton, and fetch script
+ ┣ 📜 announcement.html    # Component: Announcements section
+ ┣ 📜 assignments.html     # Component: Assignments list group
+ ┣ 📜 contact.html         # Component: Contact instructor form
+ ┣ 📜 courses.html         # Component: Course cards
+ ┣ 📜 footer.html          # Component: Page footer
+ ┣ 📜 grades.html          # Component: Grades table
+ ┣ 📜 hero.html            # Component: Welcome banner & alerts
+ ┣ 📜 navbar.html          # Component: Top navigation bar
+ ┣ 📜 profile.html         # Component: Student details card
+ ┣ 📜 schedule.html        # Component: Weekly timetable
+ ┗ 📜 stats.html           # Component: Quick statistics widgets
 
 ## 🚀 How to Run Locally
 
